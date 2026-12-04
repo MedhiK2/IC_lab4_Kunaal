@@ -8,13 +8,12 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+D latch created by and and not gates.
 
 ## How to test
 
-Explain how to use your project
+Press switch and adjust clock to turn led's on and off.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
